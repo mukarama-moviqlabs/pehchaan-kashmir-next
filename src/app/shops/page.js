@@ -8,7 +8,7 @@ import "./shops.css";
 const shops = [
   {
     id: 1,
-    name: "Pashmkaar",
+    name: "Kashmir Pashmina House",
     location: "Nigeen Bagh, Hazratbal Road, Srinagar",
     distance: 1.2,
     // Approximate coordinates for the Nigeen Bagh address area.
