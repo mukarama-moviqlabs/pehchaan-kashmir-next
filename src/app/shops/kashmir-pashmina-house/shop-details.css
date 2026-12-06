@@ -1,0 +1,677 @@
+
+.shop-details-page {
+  background: #f8f5ed;
+  color: #243b2d;
+  min-height: 100vh;
+}
+
+/* HERO */
+
+.shop-details-hero {
+  min-height: 450px;
+  padding: 75px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(22, 43, 32, 0.65), rgba(22, 43, 32, 0.82)),
+    url("/dal-lake-explore.jpg") center/cover no-repeat;
+}
+
+.shop-details-hero-content {
+  max-width: 800px;
+  color: white;
+}
+
+.shop-details-hero-content > span,
+.section-eyebrow {
+  color: #b18b4c;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.shop-details-hero-content > span {
+  color: #e4c88f;
+}
+
+.shop-details-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+.shop-details-hero p {
+  color: #eee9df;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.shop-hero-meta {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  font-size: 13px;
+  color: #f0dfbd;
+}
+
+/* ABOUT */
+
+.shop-about-section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 90px 6%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.shop-about-text h2,
+.shop-products-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 17px 0;
+}
+
+.shop-about-text p {
+  color: #77796e;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.shop-about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.shop-about-tags span {
+  padding: 9px 14px;
+  background: #e9e6d9;
+  color: #40533e;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.shop-about-image {
+  height: 370px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e6dfd0;
+}
+
+.shop-about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INFORMATION */
+
+.shop-information {
+  max-width: 1150px;
+  margin: 0 auto 80px;
+  padding: 0 6%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.shop-information-card {
+  padding: 22px 17px;
+  background: #fffdf8;
+  border: 1px solid #e9e3d7;
+  border-radius: 6px;
+}
+
+.shop-information-card span {
+  display: block;
+  color: #a9854b;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.shop-information-card strong {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* PRODUCTS */
+
+.shop-products-section {
+  background: #f0ede3;
+  padding: 85px 6%;
+}
+
+.shop-products-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.shop-products-heading p {
+  color: #77796e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.shop-featured-products {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.featured-product-card {
+  background: #fffdf8;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e8e1d5;
+  transition: 0.3s ease;
+}
+
+.featured-product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(36, 59, 45, 0.10);
+}
+
+.featured-product-image {
+  height: 300px;
+  position: relative;
+  background: #e6dfd0;
+  overflow: hidden;
+}
+
+.featured-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.featured-product-card:hover .featured-product-image img {
+  transform: scale(1.05);
+}
+
+.featured-product-image > span {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: #f8f5ed;
+  color: #40533e;
+  padding: 8px 13px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+.featured-product-info {
+  padding: 25px;
+}
+
+.product-code {
+  font-size: 10px;
+  color: #b18b4c;
+  letter-spacing: 2px;
+}
+
+.featured-product-info h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.featured-product-info > p {
+  font-size: 13px;
+  color: #77796e;
+  line-height: 1.7;
+  min-height: 65px;
+}
+
+.featured-product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #eee8dc;
+}
+
+.featured-product-bottom > strong {
+  font-size: 19px;
+  color: #405b3c;
+}
+
+.featured-product-bottom button {
+  background: #344d37;
+  color: white;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.featured-product-bottom button:hover {
+  background: #a9854b;
+}
+
+.featured-product-bottom button span {
+  margin-left: 6px;
+}
+
+/* STORY BANNER */
+
+.shop-story-banner {
+  padding: 85px 8%;
+  text-align: center;
+  background: #294333;
+  color: white;
+}
+
+.shop-story-banner > span {
+  color: #dfc18b;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.shop-story-banner h2 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(28px, 4vw, 43px);
+  max-width: 800px;
+  margin: 20px auto;
+  line-height: 1.35;
+}
+
+.shop-story-banner p {
+  color: #d9dfd5;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* BACK LINK */
+
+.shop-details-back {
+  padding: 35px 15px;
+  text-align: center;
+}
+
+.shop-details-back a {
+  color: #526b47;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.shop-details-back a:hover {
+  color: #a9854b;
+}
+
+/* DIGITAL PASSPORT MODAL */
+
+.passport-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(15, 28, 20, 0.78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.passport-modal {
+  width: 100%;
+  max-width: 760px;
+  max-height: 92vh;
+  overflow-y: auto;
+  position: relative;
+  background: #f8f5ed;
+  border-radius: 10px;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.3);
+}
+
+.passport-close {
+  position: absolute;
+  z-index: 2;
+  right: 15px;
+  top: 15px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: #fffdf8;
+  color: #243b2d;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.passport-top {
+  padding: 23px 28px;
+  background: #294333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.passport-id {
+  color: #e0c48e;
+}
+
+.passport-image {
+  height: 300px;
+  background: #e5dfd2;
+}
+
+.passport-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.passport-content {
+  padding: 32px;
+}
+
+.passport-kicker {
+  color: #a9854b;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.passport-content h2 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.passport-description {
+  color: #77796e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.passport-price {
+  margin: 22px 0;
+  padding: 18px;
+  background: #eae7dc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.passport-price span {
+  color: #77796e;
+  font-size: 13px;
+}
+
+.passport-price strong {
+  color: #405b3c;
+  font-size: 22px;
+}
+
+.passport-facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  border-top: 1px solid #ded8ca;
+  border-left: 1px solid #ded8ca;
+}
+
+.passport-facts > div {
+  padding: 16px;
+  border-right: 1px solid #ded8ca;
+  border-bottom: 1px solid #ded8ca;
+}
+
+.passport-facts span {
+  display: block;
+  color: #a9854b;
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.passport-facts strong {
+  display: block;
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+.passport-section {
+  margin-top: 38px;
+}
+
+.passport-section h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin: 12px 0 20px;
+}
+
+.artisan-profile {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  background: #ebe8dd;
+  border-radius: 6px;
+}
+
+.artisan-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #405b3c;
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+.artisan-profile h4 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.artisan-profile p {
+  font-size: 12px;
+  color: #77796e;
+  line-height: 1.6;
+}
+
+.artisan-story {
+  color: #77796e;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 16px;
+}
+
+.making-timeline {
+  border-left: 2px solid #c7b487;
+  margin-left: 13px;
+  padding-left: 25px;
+}
+
+.making-step {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+}
+
+.step-number {
+  position: absolute;
+  left: -39px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #405b3c;
+  color: white;
+  font-size: 11px;
+}
+
+.making-step p {
+  font-size: 13px;
+  color: #5e675a;
+  line-height: 1.6;
+}
+
+.passport-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #1e3024;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.passport-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-note {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #898577;
+  margin-top: 10px;
+}
+
+.passport-footer {
+  border-top: 1px solid #ded8ca;
+  text-align: center;
+  padding-top: 25px;
+  margin-top: 38px;
+}
+
+.passport-footer span {
+  color: #a9854b;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.passport-footer p {
+  color: #898577;
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .shop-about-section {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-information {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .shop-featured-products {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 550px) {
+  .shop-details-hero {
+    min-height: 390px;
+    padding: 60px 6%;
+  }
+
+  .shop-hero-meta {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .shop-about-section {
+    padding: 60px 6%;
+  }
+
+  .shop-about-image {
+    height: 260px;
+  }
+
+  .shop-information {
+    grid-template-columns: 1fr 1fr;
+    padding: 0 5%;
+  }
+
+  .shop-information-card {
+    padding: 16px 12px;
+  }
+
+  .shop-products-section {
+    padding: 65px 5%;
+  }
+
+  .featured-product-image {
+    height: 240px;
+  }
+
+  .featured-product-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .passport-overlay {
+    padding: 8px;
+  }
+
+  .passport-content {
+    padding: 20px;
+  }
+
+  .passport-image {
+    height: 220px;
+  }
+
+  .passport-content h2 {
+    font-size: 25px;
+  }
+
+  .passport-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .passport-top {
+    padding: 20px 15px;
+    font-size: 9px;
+  }
+}

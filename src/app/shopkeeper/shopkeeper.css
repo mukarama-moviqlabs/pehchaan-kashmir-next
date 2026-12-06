@@ -1,0 +1,166 @@
+
+.shopkeeper-dashboard {
+  min-height: 100vh;
+  background: #f8f5ed;
+  color: #294735;
+  font-family: Georgia, serif;
+}
+
+.shopkeeper-header {
+  min-height: 75px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #e9e2d4;
+}
+
+.shopkeeper-logo {
+  color: #294735;
+  font-size: 23px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.shopkeeper-logout {
+  background: #31583e;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.shopkeeper-content {
+  max-width: 1100px;
+  margin: 55px auto;
+  padding: 0 25px;
+  min-height: 65vh;
+}
+
+.shopkeeper-welcome {
+  margin-bottom: 40px;
+}
+
+.shopkeeper-welcome > span,
+.shopkeeper-status > span,
+.shopkeeper-eyebrow {
+  color: #b08b48;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.shopkeeper-welcome h1 {
+  font-size: 38px;
+  margin: 14px 0;
+}
+
+.shopkeeper-welcome p {
+  color: #777;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.shopkeeper-status,
+.shopkeeper-approved,
+.my-shop-card,
+.shopkeeper-empty {
+  background: white;
+  padding: 30px;
+  border-radius: 9px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.shopkeeper-status h2,
+.shopkeeper-section h2 {
+  margin: 12px 0;
+}
+
+.shopkeeper-status p,
+.my-shop-card p,
+.shopkeeper-empty p {
+  color: #777;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.shopkeeper-status.pending {
+  border-left: 5px solid #c49a45;
+}
+
+.shopkeeper-status.rejected {
+  border-left: 5px solid #b94a48;
+}
+
+.shopkeeper-approved {
+  color: #31583e;
+  background: #edf5ed;
+  font-family: Arial, sans-serif;
+}
+
+.shopkeeper-approved span {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.shopkeeper-section {
+  margin-top: 40px;
+}
+
+.shopkeeper-section h2 {
+  font-size: 30px;
+}
+
+.my-shop-card h3,
+.shopkeeper-empty h3 {
+  font-size: 23px;
+  margin-top: 0;
+}
+
+.shopkeeper-empty span {
+  color: #b08b48;
+  font-size: 14px;
+}
+
+.shopkeeper-error {
+  background: #fff0ee;
+  color: #b42318;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.shopkeeper-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #31583e;
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+.shopkeeper-footer {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+  border-top: 1px solid #e9e2d4;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .shopkeeper-header {
+    padding: 15px 5%;
+  }
+
+  .shopkeeper-logo {
+    font-size: 18px;
+  }
+
+  .shopkeeper-welcome h1 {
+    font-size: 29px;
+  }
+}

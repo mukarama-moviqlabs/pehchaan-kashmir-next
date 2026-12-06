@@ -1,0 +1,271 @@
+
+.explore-page {
+  background: #f8f5ed;
+  color: #243b2d;
+  min-height: 100vh;
+}
+
+/* HERO SECTION */
+
+.explore-hero {
+  min-height: 570px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(15, 35, 25, 0.82) 0%,
+      rgba(15, 35, 25, 0.65) 48%,
+      rgba(15, 35, 25, 0.40) 100%
+    ),
+    url('/dal-lake-explore.jpg') center 48% / cover no-repeat;
+}
+
+.explore-hero::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.explore-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  color: #fff;
+}
+
+.explore-eyebrow,
+.explore-section-label {
+  display: block;
+  color: #d8bd85;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.explore-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(44px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.12;
+  margin: 0 0 22px;
+  color: #fff;
+}
+
+.explore-hero h1 span {
+  color: #e2c58b;
+  font-style: italic;
+}
+
+.explore-hero-content > p {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+.explore-hero-button,
+.explore-card-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.explore-hero-button {
+  background: #c9a96a;
+  color: #20392b;
+  padding: 15px 25px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.explore-hero-button:hover {
+  background: #e0c58f;
+  transform: translateY(-3px);
+}
+
+/* INTRODUCTION */
+
+.explore-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 85px 25px 55px;
+}
+
+.explore-intro h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 400;
+  margin: 0 0 18px;
+}
+
+.explore-intro > p {
+  color: #77776d;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* EXPLORE CARDS */
+
+.explore-options {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 10px 30px 90px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.explore-card {
+  min-height: 370px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #e8dfcf;
+  background: #fffdf8;
+  transition: 0.3s ease;
+}
+
+.explore-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 35px rgba(36, 59, 45, 0.09);
+}
+
+.explore-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.explore-number {
+  color: #b49a69;
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+.explore-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #edf0e8;
+  color: #345440;
+  font-size: 26px;
+}
+
+.explore-card-content h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 0 0 15px;
+}
+
+.explore-card-content > p {
+  color: #77776d;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 20px;
+}
+
+.explore-detail {
+  display: block;
+  color: #a18a5e;
+  font-size: 11px;
+  line-height: 1.8;
+  margin-bottom: 23px;
+}
+
+.explore-card-button {
+  color: #294634;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid #c9a96a;
+  padding-bottom: 9px;
+}
+
+.explore-card-button:hover {
+  color: #a17c3e;
+  gap: 25px;
+}
+
+/* CLOSING SECTION */
+
+.explore-quote {
+  text-align: center;
+  background: #20392b;
+  color: #fff;
+  padding: 75px 20px;
+}
+
+.explore-quote > span {
+  color: #c9a96a;
+  font-size: 28px;
+}
+
+.explore-quote h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 15px 0;
+}
+
+.explore-quote h2 em {
+  color: #d8b979;
+}
+
+.explore-quote p {
+  color: #d1d8d0;
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin-top: 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+  .explore-options {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .explore-hero {
+    min-height: 520px;
+    padding: 65px 25px;
+  }
+
+  .explore-hero-content > p {
+    font-size: 14px;
+  }
+
+  .explore-intro {
+    padding: 65px 22px 40px;
+  }
+
+  .explore-options {
+    grid-template-columns: 1fr;
+    padding: 10px 20px 65px;
+  }
+
+  .explore-card {
+    min-height: 330px;
+  }
+}

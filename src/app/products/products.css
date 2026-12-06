@@ -1,0 +1,260 @@
+
+.products-page {
+  background: #f8f5ed;
+  color: #243b2d;
+  min-height: 100vh;
+}
+
+/* HERO SECTION */
+
+.products-hero {
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 70px 10%;
+  background:
+    linear-gradient(rgba(25, 48, 35, 0.72), rgba(25, 48, 35, 0.78)),
+    url("/dal-lake-explore.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.products-hero-content {
+  max-width: 750px;
+}
+
+.products-hero-content span,
+.products-heading span {
+  color: #c9a65b;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.products-hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 58px);
+  color: #fffaf0;
+  margin: 20px 0;
+}
+
+.products-hero-content p {
+  color: #eee8dc;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* MAIN CONTENT */
+
+.products-content {
+  max-width: 1250px;
+  margin: auto;
+  padding: 75px 6%;
+}
+
+.products-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.products-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 14px 0;
+}
+
+.products-heading p {
+  color: #77796e;
+  font-size: 15px;
+}
+
+/* SEARCH */
+
+.products-search {
+  max-width: 550px;
+  margin: 0 auto 30px;
+}
+
+.products-search input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 1px solid #d8d1bf;
+  border-radius: 30px;
+  background: #fffdf8;
+  outline: none;
+  color: #243b2d;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.products-search input:focus {
+  border-color: #b69750;
+  box-shadow: 0 0 0 3px rgba(182, 151, 80, 0.12);
+}
+
+/* CATEGORY FILTERS */
+
+.products-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 45px;
+}
+
+.products-filters button {
+  padding: 10px 20px;
+  border: 1px solid #d8d1bf;
+  border-radius: 25px;
+  background: transparent;
+  color: #435744;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.products-filters button:hover,
+.products-filters button.active {
+  background: #294b35;
+  color: #fffaf0;
+  border-color: #294b35;
+}
+
+/* PRODUCT GRID */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.product-card {
+  background: #fffdf8;
+  border: 1px solid #e9e2d4;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 30px rgba(36, 59, 45, 0.12);
+}
+
+.product-image {
+  height: 250px;
+  position: relative;
+  overflow: hidden;
+  background: #e8e1d2;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.06);
+}
+
+.product-image span {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #f8f5ed;
+  color: #294b35;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.product-info {
+  padding: 22px;
+}
+
+.product-info h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  margin: 0 0 13px;
+  color: #294b35;
+}
+
+.product-price {
+  color: #a47c32;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.demo-label {
+  color: #999184;
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+.no-products {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px;
+  color: #77796e;
+}
+
+/* BACK LINK */
+
+.products-back {
+  text-align: center;
+  margin-top: 55px;
+}
+
+.products-back a {
+  color: #294b35;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.products-back a:hover {
+  color: #a47c32;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .products-hero {
+    min-height: 330px;
+    padding: 60px 7%;
+  }
+
+  .products-content {
+    padding: 55px 6%;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .product-image {
+    height: 240px;
+  }
+
+  .products-filters {
+    gap: 8px;
+  }
+
+  .products-filters button {
+    padding: 9px 14px;
+    font-size: 12px;
+  }
+}

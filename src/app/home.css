@@ -1,0 +1,1002 @@
+
+/* =========================================
+   PEHCHAAN-E-KASHMIR — HOMEPAGE
+   ========================================= */
+
+.home-page {
+  --home-cream: #f8f5ed;
+  --home-paper: #fffefa;
+  --home-green: #203b2c;
+  --home-green-light: #315c42;
+  --home-gold: #b28a50;
+  --home-gold-light: #e2bd80;
+  --home-text: #253c2f;
+  --home-muted: #77776d;
+
+  background: var(--home-cream);
+  color: var(--home-text);
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.home-page * {
+  box-sizing: border-box;
+}
+
+.home-page a {
+  text-decoration: none;
+}
+
+/* Navigation */
+
+.home-navbar {
+  width: 100%;
+  min-height: 88px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: var(--home-paper);
+  position: relative;
+  z-index: 10;
+  border-bottom: 1px solid rgba(32, 59, 44, 0.08);
+}
+
+.home-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--home-green);
+}
+
+.logo-mark {
+  width: 43px;
+  height: 43px;
+  border: 1px solid var(--home-gold);
+  color: var(--home-gold);
+  display: grid;
+  place-items: center;
+  font-family: Georgia, serif;
+  font-size: 27px;
+}
+
+.logo-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.logo-copy strong {
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+
+.logo-copy small {
+  color: var(--home-gold);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.home-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.home-nav-links a {
+  color: #4e5b50;
+  font-size: 12px;
+  transition: color 0.25s ease;
+}
+
+.home-nav-links a:hover {
+  color: var(--home-gold);
+}
+
+.home-auth {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.home-login {
+  color: var(--home-green);
+  font-size: 12px;
+}
+
+.home-register {
+  padding: 13px 18px;
+  color: white;
+  background: var(--home-green);
+  font-size: 11px;
+  letter-spacing: 0.3px;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.home-register:hover {
+  background: var(--home-green-light);
+  transform: translateY(-2px);
+}
+
+.home-register span {
+  margin-left: 9px;
+  color: var(--home-gold-light);
+}
+
+/* Hero */
+
+.home-hero {
+  min-height: 660px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #26392d;
+  color: white;
+  isolation: isolate;
+}
+
+.hero-image,
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(14, 31, 22, 0.72) 0%,
+      rgba(14, 31, 22, 0.45) 43%,
+      rgba(14, 31, 22, 0.80) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(14, 31, 22, 0.25),
+      transparent 35%
+    );
+}
+
+.hero-content {
+  max-width: 700px;
+  padding: 100px 0 125px 10%;
+}
+
+.hero-eyebrow,
+.home-section-label {
+  color: var(--home-gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e4c99d;
+}
+
+.hero-eyebrow span {
+  width: 27px;
+  height: 1px;
+  background: var(--home-gold-light);
+}
+
+.hero-content h1 {
+  margin: 30px 0 23px;
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 7vw, 88px);
+  line-height: 1.04;
+  font-weight: normal;
+  letter-spacing: -3px;
+}
+
+.hero-content h1 em,
+.home-heritage h2 em,
+.home-artisans h2 em,
+.home-discover h2 em,
+.home-join h2 em {
+  color: var(--home-gold-light);
+  font-weight: normal;
+}
+
+.hero-content > p {
+  max-width: 450px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.hero-primary {
+  padding: 16px 22px;
+  background: var(--home-gold);
+  color: white;
+  font-size: 12px;
+  transition: background 0.25s ease;
+}
+
+.hero-primary:hover {
+  background: #98713d;
+}
+
+.hero-primary span {
+  margin-left: 15px;
+}
+
+.hero-secondary {
+  color: white;
+  font-size: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  padding-bottom: 5px;
+}
+
+.hero-caption {
+  position: absolute;
+  bottom: 27px;
+  left: 7%;
+  right: 7%;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.hero-side-note {
+  position: absolute;
+  right: 35px;
+  top: 50%;
+  writing-mode: vertical-rl;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 9px;
+  letter-spacing: 3px;
+  transform: translateY(-50%);
+}
+
+/* Intro strip */
+
+.home-intro-strip {
+  min-height: 76px;
+  padding: 20px 8%;
+  background: var(--home-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  color: #f3ead8;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.intro-star {
+  color: var(--home-gold-light);
+  font-size: 18px;
+}
+
+/* Heritage */
+
+.home-heritage {
+  padding: 125px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 95px;
+}
+
+.heritage-image-wrap {
+  position: relative;
+  height: 510px;
+}
+
+.heritage-image-wrap > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heritage-image-label {
+  position: absolute;
+  bottom: -25px;
+  right: -25px;
+  width: 220px;
+  padding: 23px;
+  background: var(--home-green);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.heritage-image-label span {
+  color: var(--home-gold-light);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.heritage-image-label strong {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: normal;
+}
+
+.heritage-copy h2,
+.crafts-heading h2,
+.home-artisans h2,
+.home-discover h2,
+.home-join h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 4.3vw, 57px);
+  font-weight: normal;
+  line-height: 1.18;
+  letter-spacing: -1.5px;
+}
+
+.heritage-copy h2 {
+  margin: 25px 0;
+}
+
+.heritage-copy h2 em {
+  color: var(--home-gold);
+}
+
+.heritage-copy > p,
+.artisan-copy > p,
+.discover-copy > p {
+  color: var(--home-muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.text-link,
+.artisan-link {
+  display: inline-block;
+  margin-top: 22px;
+  color: var(--home-green);
+  font-size: 12px;
+  border-bottom: 1px solid var(--home-gold);
+  padding-bottom: 8px;
+}
+
+.text-link span,
+.artisan-link span {
+  margin-left: 12px;
+  color: var(--home-gold);
+}
+
+.heritage-signature {
+  margin-top: 55px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--home-gold);
+}
+
+.heritage-signature span {
+  font-family: Georgia, serif;
+  font-size: 29px;
+}
+
+.heritage-signature small {
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+/* Crafts */
+
+.home-crafts {
+  padding: 110px 9%;
+  background: #eeeadf;
+}
+
+.crafts-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 48px;
+}
+
+.crafts-heading h2 {
+  margin: 18px 0 10px;
+}
+
+.crafts-heading > div > p {
+  color: var(--home-muted);
+  font-size: 13px;
+}
+
+.crafts-decoration {
+  color: var(--home-gold);
+  font-size: 65px;
+  padding-right: 15px;
+}
+
+.home-craft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.home-craft-card {
+  background: var(--home-paper);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-craft-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 20px 45px rgba(32, 59, 44, 0.10);
+}
+
+.craft-image {
+  position: relative;
+  height: 290px;
+  overflow: hidden;
+  background: #ddd5c6;
+}
+
+.craft-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.home-craft-card:hover .craft-image img {
+  transform: scale(1.06);
+}
+
+.craft-number {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  padding: 9px 12px;
+  background: var(--home-cream);
+  color: var(--home-green);
+  font-family: Georgia, serif;
+  font-size: 13px;
+}
+
+.craft-info {
+  padding: 27px 25px 30px;
+}
+
+.craft-subtitle {
+  color: var(--home-gold);
+  font-size: 9px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.craft-info h3 {
+  margin: 13px 0 10px;
+  color: var(--home-green);
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: normal;
+}
+
+.craft-info p {
+  min-height: 52px;
+  color: var(--home-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.craft-info a {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--home-green);
+  font-size: 11px;
+  border-bottom: 1px solid var(--home-gold);
+  padding-bottom: 7px;
+}
+
+.craft-info a span {
+  color: var(--home-gold);
+  margin-left: 9px;
+}
+
+/* Artisans */
+
+.home-artisans {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 570px;
+  background: var(--home-green);
+  color: white;
+}
+
+.artisan-photo {
+  min-height: 570px;
+}
+
+.artisan-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.artisan-copy {
+  padding: 95px 12%;
+  align-self: center;
+}
+
+.artisan-copy h2 {
+  margin: 24px 0;
+}
+
+.artisan-copy > p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.artisan-copy h2 em {
+  color: var(--home-gold-light);
+}
+
+.artisan-link {
+  color: white;
+  margin-top: 28px;
+}
+
+/* QR discovery */
+
+.home-discover {
+  padding: 115px 12%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 70px;
+  background: var(--home-paper);
+}
+
+.home-discover h2 {
+  margin: 22px 0;
+}
+
+.home-discover h2 em {
+  color: var(--home-gold);
+}
+
+.discover-button {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 15px 21px;
+  background: var(--home-green);
+  color: white;
+  font-size: 11px;
+}
+
+.discover-button span {
+  margin-left: 12px;
+  color: var(--home-gold-light);
+}
+
+.discover-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 360px;
+  background: #eeeadf;
+}
+
+.discover-frame {
+  width: 220px;
+  min-height: 270px;
+  padding: 23px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--home-cream);
+  border: 1px solid #d9c9ad;
+  box-shadow: 0 15px 40px rgba(32, 59, 44, 0.12);
+  transform: rotate(-4deg);
+}
+
+.discover-topline,
+.discover-scan {
+  color: var(--home-green);
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+.qr-art {
+  width: 140px;
+  height: 140px;
+  position: relative;
+  background:
+    repeating-conic-gradient(
+      var(--home-green) 0% 25%,
+      transparent 0% 50%
+    ) 0 0 / 14px 14px;
+  border: 9px solid var(--home-cream);
+}
+
+.qr-corner {
+  position: absolute;
+  width: 37px;
+  height: 37px;
+  background: var(--home-cream);
+  border: 6px solid var(--home-green);
+}
+
+.qr-one {
+  top: 0;
+  left: 0;
+}
+
+.qr-two {
+  top: 0;
+  right: 0;
+}
+
+.qr-three {
+  bottom: 0;
+  left: 0;
+}
+
+.qr-center {
+  position: absolute;
+  inset: 43px;
+  display: grid;
+  place-items: center;
+  background: var(--home-cream);
+  color: var(--home-gold);
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.discover-flower {
+  position: absolute;
+  right: 12%;
+  top: 10%;
+  color: var(--home-gold);
+  font-size: 48px;
+}
+
+/* Join section */
+
+.home-join {
+  padding: 105px 20px;
+  text-align: center;
+  background:
+    linear-gradient(rgba(24, 49, 35, 0.91), rgba(24, 49, 35, 0.91)),
+    url('https://www.lokpriya.com/images/karigari-hero.jpg') center/cover;
+  color: white;
+}
+
+.home-join h2 {
+  margin: 22px 0;
+}
+
+.home-join > p {
+  max-width: 510px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.join-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.join-primary {
+  padding: 15px 20px;
+  background: var(--home-gold);
+  color: white;
+  font-size: 11px;
+}
+
+.join-primary span {
+  margin-left: 12px;
+}
+
+.join-secondary {
+  color: white;
+  font-size: 11px;
+  border-bottom: 1px solid var(--home-gold-light);
+  padding-bottom: 7px;
+}
+
+/* Footer */
+
+.home-footer {
+  padding: 65px 9% 25px;
+  background: #172d21;
+  color: white;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  padding-bottom: 55px;
+}
+
+.footer-logo {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  letter-spacing: 1.5px;
+}
+
+.footer-brand p {
+  margin: 16px 0 9px;
+  color: var(--home-gold-light);
+  font-family: Georgia, serif;
+  font-size: 15px;
+}
+
+.footer-brand > span {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 11px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 85px;
+}
+
+.footer-links > div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-links strong {
+  margin-bottom: 5px;
+  color: var(--home-gold-light);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 11px;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--home-gold-light);
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1000px) {
+  .home-navbar {
+    padding: 18px 5%;
+    flex-wrap: wrap;
+  }
+
+  .home-nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    padding: 12px 0 3px;
+  }
+
+  .home-heritage {
+    gap: 55px;
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .home-discover {
+    padding-left: 8%;
+    padding-right: 8%;
+    gap: 35px;
+  }
+
+  .footer-links {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 700px) {
+  .home-navbar {
+    gap: 15px;
+  }
+
+  .home-nav-links {
+    gap: 18px;
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+
+  .home-nav-links a {
+    white-space: nowrap;
+    font-size: 11px;
+  }
+
+  .home-auth {
+    gap: 12px;
+  }
+
+  .home-register {
+    padding: 11px 12px;
+    font-size: 10px;
+  }
+
+  .home-hero {
+    min-height: 620px;
+  }
+
+  .hero-content {
+    padding: 95px 8% 120px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(51px, 12vw, 72px);
+  }
+
+  .hero-side-note {
+    display: none;
+  }
+
+  .hero-caption {
+    left: 8%;
+    right: 8%;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .home-intro-strip {
+    gap: 13px;
+    flex-wrap: wrap;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .home-heritage {
+    padding: 80px 8%;
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+
+  .heritage-image-wrap {
+    height: 390px;
+    margin-right: 15px;
+  }
+
+  .heritage-image-label {
+    right: -15px;
+    width: 190px;
+  }
+
+  .home-crafts {
+    padding: 80px 7%;
+  }
+
+  .crafts-decoration {
+    display: none;
+  }
+
+  .home-craft-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .craft-image {
+    height: 300px;
+  }
+
+  .home-artisans {
+    grid-template-columns: 1fr;
+  }
+
+  .artisan-photo {
+    min-height: 360px;
+    height: 360px;
+  }
+
+  .artisan-copy {
+    padding: 65px 8%;
+  }
+
+  .home-discover {
+    padding: 80px 8%;
+    grid-template-columns: 1fr;
+  }
+
+  .discover-visual {
+    min-height: 320px;
+  }
+
+  .home-join {
+    padding: 80px 8%;
+  }
+
+  .footer-main {
+    flex-direction: column;
+    gap: 45px;
+  }
+
+  .footer-links {
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 420px) {
+  .logo-copy strong {
+    font-size: 11px;
+  }
+
+  .logo-copy small {
+    font-size: 8px;
+  }
+
+  .logo-mark {
+    width: 37px;
+    height: 37px;
+  }
+
+  .home-auth {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .hero-actions,
+  .join-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-links {
+    flex-direction: column;
+  }
+}
+/* Centre the Urdu brand name */
+.logo-copy {
+  align-items: center;
+}
+
+.logo-urdu,
+.logo-copy > span:first-child {
+  text-align: center;
+  align-self: center;
+}
+
+/* Move the P logo slightly down */
+.logo-mark {
+  transform: translateY(9px);
+}
